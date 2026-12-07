@@ -20,5 +20,5 @@ git-version = { id = "me.qoomon.git-versioning", version = "7.0.0" }
 gradleup-nmcp-aggregation = { id = "com.gradleup.nmcp.aggregation", version = "1.6.2"}
 jetbrains-kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
 jetbrains-kotlin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
-kotlinter = { id = "org.jmailen.kotlinter", version = "5.7.0" }
+kotlinter = { id = "org.jmailen.kotlinter", version = "5.7.1" }
 sonatype-maven-central = { id = "com.vanniktech.maven.publish", version = "0.37.0" }
